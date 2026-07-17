@@ -22,16 +22,19 @@ const App = () => {
         <Nav />
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="/contactus" element={<ContactUs />} />
+          <Route
+            path="/contactus"
+            element={<ContactUs user="ram krishna hari" />}
+          />
           <Route path="/form" element={<Form />} />
           <Route path="/form01" element={<Form01 />} />
           <Route path="/practice05" element={<Practice05 />} />
           <Route path="/layout" element={<Layout />} />
           <Route path="/crud" element={<Crud />} />
           <Route path="/crud02" element={<Crud02 />} />
-          <Route path="/hooks" element={<Hooks />} />{" "}
+          <Route path="/hooks" element={<Hooks />} />
         </Routes>
-      </BrowserRouter>{" "}
+      </BrowserRouter>
     </Context.Provider>
   );
 };

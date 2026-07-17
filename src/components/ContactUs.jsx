@@ -1,9 +1,9 @@
 import React from "react";
 
-const ContactUs = () => {
+const ContactUs = ({ user }) => {
   return (
     <div>
-      <h1> ContactUs</h1>
+      <h1> ContactUs {user} </h1>
     </div>
   );
 };
