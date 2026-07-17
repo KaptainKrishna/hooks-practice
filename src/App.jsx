@@ -11,23 +11,28 @@ import Layout from "./components/Layout";
 import Crud from "./components/Crud";
 import Crud02 from "./components/Crud02";
 import Hooks from "./components/Hooks";
+import Context from "./components/Context";
+import { useState } from "react";
 
 const App = () => {
+  const [session, setSession] = useState(null);
   return (
-    <BrowserRouter>
-      <Nav />
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/contactus" element={<ContactUs />} />
-        <Route path="/form" element={<Form />} />
-        <Route path="/form01" element={<Form01 />} />
-        <Route path="/practice05" element={<Practice05 />} />
-        <Route path="/layout" element={<Layout />} />
-        <Route path="/crud" element={<Crud />} />
-        <Route path="/crud02" element={<Crud02 />} />
-        <Route path="/hooks" element={<Hooks />} />{" "}
-      </Routes>
-    </BrowserRouter>
+    <Context.Provider value={{ session, setSession }}>
+      <BrowserRouter>
+        <Nav />
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/contactus" element={<ContactUs />} />
+          <Route path="/form" element={<Form />} />
+          <Route path="/form01" element={<Form01 />} />
+          <Route path="/practice05" element={<Practice05 />} />
+          <Route path="/layout" element={<Layout />} />
+          <Route path="/crud" element={<Crud />} />
+          <Route path="/crud02" element={<Crud02 />} />
+          <Route path="/hooks" element={<Hooks />} />{" "}
+        </Routes>
+      </BrowserRouter>{" "}
+    </Context.Provider>
   );
 };
 
