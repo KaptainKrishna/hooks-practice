@@ -14,6 +14,7 @@ const Nav = () => {
         <Link to={"/crud"}>Crud</Link>
         <Link to={"/crud02"}>Crud02</Link>
         <Link to={"/hooks"}>Hooks</Link>
+        <Link to={"/card"}>Card</Link>
         <li>Service</li>
       </div>
     </div>

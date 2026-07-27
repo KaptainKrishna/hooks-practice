@@ -13,6 +13,7 @@ import Crud02 from "./components/Crud02";
 import Hooks from "./components/Hooks";
 import Context from "./components/Context";
 import { useState } from "react";
+import Card from "./components/Card";
 
 const App = () => {
   const [session, setSession] = useState(null);
@@ -33,6 +34,7 @@ const App = () => {
           <Route path="/crud" element={<Crud />} />
           <Route path="/crud02" element={<Crud02 />} />
           <Route path="/hooks" element={<Hooks />} />
+          <Route path="/card" element={<Card />} />
         </Routes>
       </BrowserRouter>
     </Context.Provider>

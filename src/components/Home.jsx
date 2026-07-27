@@ -2,6 +2,7 @@ import React from "react";
 import Button from "./shared/Button";
 import { useContext } from "react";
 import Context from "./Context";
+import Card from "./Card";
 
 const Home = () => {
   const { session, setSession } = useContext(Context);
@@ -18,6 +19,18 @@ const Home = () => {
         <Button type="danger" onclick={() => setSession("demo@gmail.com")}>
           Delete
         </Button>
+      </div>
+      <div className="flex gap-8">
+        <Card
+          img="/images/food01.png"
+          name="product 1"
+          dis="lorem hai jklasjdjfhasfjdk "
+        />
+        <Card
+          img="/images/food02.png"
+          name="product 1"
+          dis="lorem hai jklasjdjfhasfjdk "
+        />
       </div>
     </div>
   );
